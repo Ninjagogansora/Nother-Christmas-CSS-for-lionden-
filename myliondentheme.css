@@ -1,0 +1,47 @@
+/* CSS by thegreatone1 */
+
+body {
+    background-color: black;
+    background-image: url("https://i.ibb.co/60gzS2hv/northern-lights-in-the-sky-tromso-norway.jpg");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: white;
+    font-size: 40px;
+    text-align: center;
+    text-shadow: 0 0 10px white;
+    font-family: Georgia, serif;
+    margin-top: 50px;
+
+}
+
+p {
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    padding: 10px;
+    border: 1px solid white;
+}
+
+.panel {
+    width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.7);
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px white;
+}
+
+.cave-grid {
+    background-color: rgba(0, 0, 0, 0.7);
+    background-image: url("https://i.ibb.co/rR4vQrG7/arctic-symphony-dancing-lights-over-northern-norway.jpg");
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 0 0 15px white;
+    margin: 10px;
+}
